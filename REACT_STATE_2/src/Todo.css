@@ -1,0 +1,136 @@
+/* Main container */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+div {
+  max-width: 500px;
+  margin: 40px auto;
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  color: #444;
+  margin-bottom: 20px;
+  font-size: 28px;
+  letter-spacing: 1px;
+  animation: slideDown 0.7s ease-in-out;
+}
+
+/* Input */
+input[type="text"] {
+  width: 65%;
+  padding: 10px;
+  border: 2px solid #74b9ff;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #0984e3;
+  box-shadow: 0 0 8px rgba(9, 132, 227, 0.5);
+}
+
+/* Buttons */
+button {
+  background: #74b9ff;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  color: white;
+}
+
+button:hover {
+  background: #0984e3;
+  transform: scale(1.08);
+}
+
+/* Todo List */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  background: #f1f2f6;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: transform 0.3s ease, background 0.3s ease;
+  animation: popIn 0.4s ease-in-out;
+}
+
+li:hover {
+  background: #dfe6e9;
+  transform: translateX(5px);
+}
+
+/* Task text */
+li span {
+  flex: 1;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+li span.done {
+  text-decoration: line-through;
+  color: #636e72;
+  font-style: italic;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

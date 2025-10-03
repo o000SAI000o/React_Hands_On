@@ -1,0 +1,136 @@
+/* Infobox.css */
+
+.Infobox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 40px auto;
+  font-family: 'Poppins', sans-serif;
+  color: #f5f5f5;
+  text-align: center;
+  width: 800px;
+  border-radius: 10px;
+  background-color: rgb(47, 61, 25);
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+/* Heading */
+.Infobox h1 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  padding: 10px;
+  background: linear-gradient(90deg, #ffffff, #69ff6e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+}
+
+/* Weather Icon inside Typography */
+.Infobox img {
+  height: 30px;
+  width: 35px;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+/* Card Styling */
+.Infobox .MuiCard-root {
+  width: 100%;
+  border-radius: 16px;
+  background: rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Infobox .MuiCard-root:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(178, 255, 96, 0.3);
+}
+
+/* Card Media */
+.Infobox .MuiCardMedia-root {
+  filter: brightness(1);
+  transition: filter 0.3s ease-in-out;
+}
+
+.Infobox .MuiCard-root:hover .MuiCardMedia-root {
+  filter: brightness(1);
+}
+
+/* Typography */
+.Infobox .MuiTypography-root {
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid rgb(87, 87, 87);
+  border-radius: 10px;
+  line-height: 1.5;
+  font-weight: 700;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #ffffff;
+}
+.Infobox .MuiTypography-root:hover{
+  transform: translateY(-6px);
+  box-shadow:  0 8px 10px rgba(116, 116, 116, 0.789);
+}
+
+.Infobox .MuiTypography-root strong {
+  color: #d7ff7a;
+  font-size: large;
+  font-weight: 200;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: left;
+  text-transform: capitalize;
+}
+
+/* Buttons */
+.Infobox .MuiCardActions-root {
+  display: flex;
+  justify-content: center;
+  padding: 12px;
+}
+
+.Infobox .MuiButton-root {
+  border-radius: 30px;
+  text-transform: none;
+  padding: 6px 18px;
+  font-weight: 500;
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.Infobox .MuiButton-root:hover {
+  background-color: #a8ff78;
+  color: #2f3d19;
+  transform: scale(1.05);
+}
+.air-quality {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.aq-cards {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.aq-card {
+  background-color: rgba(255,255,255,0.1);
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  color: #a8ff78;
+  transition: transform 0.2s;
+}
+
+.aq-card:hover {
+  transform: translateY(-3px);
+  background-color: rgba(168,255,120,0.2);
+}

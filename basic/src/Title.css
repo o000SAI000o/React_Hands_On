@@ -1,0 +1,10 @@
+.title {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+
+.title:hover {
+  color: #f253ba;
+}
+

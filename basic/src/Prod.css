@@ -1,0 +1,70 @@
+.Product {
+  display: inline-block;
+  width: 150px;
+  height: 150px;
+  max-width: 320px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(100, 108, 255, 0.15);
+  border: 1px solid #e2e8f0;
+  margin: 10px;
+  vertical-align: top;
+  transition: box-shadow 0.2s;
+}
+
+.Product:hover {
+  box-shadow: 0 8px 28px #f253ba22;
+}
+
+.Product h3 {
+  margin-top: 0;
+  margin-bottom: 32px;
+  font-size: 1em;
+  color: #646cff;
+  font-weight: 600;
+}
+
+.Product .price {
+  font-size: 1em;
+  font-weight: 400;
+  margin-top: 60px;
+}
+
+.Product h5:last-of-type {
+  width: 150px;
+  height: 28px;
+  background: #ffe066;
+  color: #222;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  font-weight: 500;
+  display: inline-block;
+}
+.price-bar {
+  width: 122px;
+  margin-top: 57px;
+  display: inline-flex;
+  align-items: center;
+  background: #ffe066;
+  color: #222;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  padding: 8px 14px;
+  font-weight: 600;
+  justify-content: center;
+  gap: 12px;
+}
+
+.old-price {
+  color: #888;
+  text-decoration: line-through;
+  margin-right: 8px;
+  font-weight: 500;
+  font-size: 1em;
+}
+
+.new-price {
+  color: #222;
+  font-weight: 700;
+  font-size: 1em;
+}

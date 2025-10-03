@@ -1,0 +1,13 @@
+.product {
+  border: 1px solid #fefefe;
+  box-shadow: 0 0px 0px #ffffff;
+  font-weight: 500;
+  color: #f1f1f1;
+  text-decoration: inherit;
+}
+
+.product:hover {
+  color: #b9ff6f;
+  box-shadow: 0 2px 20px #b9ff6f;;
+
+}
